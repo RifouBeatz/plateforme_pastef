@@ -3,6 +3,7 @@ import logoPastef from '../assets/pastef-logo-section.png'
 import rallyPhoto from '../assets/rally.jpg'
 import rallyPhotoTwo from '../assets/rally-2.jpg'
 import rallyPhotoThree from '../assets/rally-3.jpg'
+import sectionPologneBanner from '../assets/pastef-section-pologne.jpg'
 
 const STATUTS = ['Sympathisant', 'Militant']
 const PAYS = ['Pologne', 'République Tchèque', 'Slovaquie', 'Roumanie', 'Ukraine', 'Estonie', 'Lettonie', 'Lituanie']
@@ -77,7 +78,35 @@ function Register() {
         </section>
 
         <section className="border-b border-[#d9dfd4] bg-white px-5 py-5 sm:px-8"><div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-7 gap-y-3 text-sm font-semibold text-[#476052]"><span className="text-xs font-bold uppercase tracking-[.18em] text-[#ce1126]">Notre section</span>{PAYS.map((pays) => <span key={pays} className="whitespace-nowrap">{pays}</span>)}</div></section>
-        <section id="section" className="px-5 py-20 sm:px-8 sm:py-28"><div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[.82fr_1.18fr] lg:items-center lg:gap-20"><div className="relative"><div className="absolute -left-4 -top-4 h-24 w-24 border-l-2 border-t-2 border-[#ce1126]" /><img src={rallyPhoto} alt="Les Patriotes réunis" className="relative aspect-[4/5] w-full max-w-md object-cover shadow-[18px_18px_0_#dce9d4] sm:aspect-[5/6]" /><div className="absolute -bottom-5 -right-3 bg-[#ce1126] px-5 py-4 text-white shadow-lg sm:-right-8"><span className="block text-2xl font-black">Patrie</span><span className="text-xs uppercase tracking-[.18em] text-white/80">Engagement · Fraternité</span></div></div><div><p className="section-kicker">Notre section</p><h2 className="mt-4 max-w-2xl text-3xl font-black leading-tight text-[#123622] sm:text-5xl">Une communauté qui s’organise, s’entraide et agit.</h2><p className="mt-6 max-w-2xl text-base leading-8 text-[#5c6e62]">PASTEF - Les Patriotes, Section Pologne rassemble et accompagne les militantes, militants et sympathisants sénégalais établis dans sa juridiction. Fidèle à la démocratie, au don de soi pour la Patrie, au panafricanisme, au travail, à l’éthique et à la fraternité, elle constitue un espace d’engagement, d’information et de solidarité.</p><div className="mt-8 grid max-w-xl grid-cols-2 gap-3 sm:grid-cols-3"><Value label="Mobiliser" /><Value label="Informer" /><Value label="Soutenir" /></div></div></div></section>
+        <section id="section" className="px-5 py-20 sm:px-8 sm:py-28">
+          <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[.82fr_1.18fr] lg:items-center lg:gap-20">
+            <div className="relative">
+              <div className="absolute -left-4 -top-4 h-24 w-24 border-l-2 border-t-2 border-[#ce1126]" />
+              <img src={rallyPhoto} alt="Les Patriotes réunis" className="relative aspect-[4/5] w-full max-w-md object-cover shadow-[18px_18px_0_#dce9d4] sm:aspect-[5/6]" />
+              <div className="absolute -bottom-5 -right-3 bg-[#ce1126] px-5 py-4 text-white shadow-lg sm:-right-8">
+                <span className="block text-2xl font-black">Patrie</span>
+                <span className="text-xs uppercase tracking-[.18em] text-white/80">Engagement · Fraternité</span>
+              </div>
+            </div>
+            <div>
+              <p className="section-kicker">Notre section</p>
+              <h2 className="mt-4 max-w-2xl text-3xl font-black leading-tight text-[#123622] sm:text-5xl">Une communauté qui s’organise, s’entraide et agit.</h2>
+              <p className="mt-6 max-w-2xl text-base leading-8 text-[#5c6e62]">PASTEF - Les Patriotes, Section Pologne rassemble et accompagne les militantes, militants et sympathisants sénégalais établis dans sa juridiction. Fidèle à la démocratie, au don de soi pour la Patrie, au panafricanisme, au travail, à l’éthique et à la fraternité, elle constitue un espace d’engagement, d’information et de solidarité.</p>
+              <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                <Value label="Mobiliser" />
+                <Value label="Informer" />
+                <Value label="Soutenir" />
+              </div>
+              <div className="section-banner mt-6 overflow-hidden rounded-2xl border border-white/70 bg-[#071d13] shadow-[0_18px_45px_rgba(21,52,35,.14)]">
+                <img
+                  src={sectionPologneBanner}
+                  alt="Section PASTEF Pologne et pays de la juridiction"
+                  className="block aspect-[16/9] h-auto w-full object-contain"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
 
         <section id="adhesion" className="relative overflow-hidden bg-[#e8eee5] px-5 py-20 sm:px-8 sm:py-28"><div className="relative mx-auto grid max-w-6xl gap-12 lg:grid-cols-[.9fr_1.1fr] lg:items-start lg:gap-20"><div className="pt-2"><p className="section-kicker">Le prochain chapitre commence ici</p><h2 className="mt-4 text-4xl font-black leading-tight text-[#123622] sm:text-5xl">Faites entendre votre engagement.</h2><p className="mt-6 max-w-md text-base leading-7 text-[#5c6e62]">Quelques informations suffisent pour rejoindre notre mouvement et être tenu au courant des actions de la Section Pologne.</p><div className="mt-9 border-l-2 border-[#ce1126] pl-5 text-sm leading-6 text-[#476052]">L’email est facultatif. Vous pouvez vous inscrire avec un numéro de téléphone.</div></div><div className="form-shell bg-white p-6 shadow-[0_24px_70px_rgba(21,52,35,.13)] sm:p-9"><div className="mb-7 border-b border-[#e4e9e2] pb-6"><p className="text-xs font-bold uppercase tracking-[.2em] text-[#ce1126]">Inscription</p><h3 className="mt-2 text-2xl font-black text-[#123622]">Rejoindre la section</h3></div>{status === 'success' ? <SuccessMessage onReset={() => setStatus('idle')} /> : <form onSubmit={handleSubmit} className="space-y-5"><div className="grid grid-cols-1 gap-5 sm:grid-cols-2"><Field label="Nom" name="nom" value={form.nom} onChange={handleChange} /><Field label="Prénom(s)" name="prenoms" value={form.prenoms} onChange={handleChange} /></div><div className="grid grid-cols-1 gap-5 sm:grid-cols-2"><Field label="Ville" name="ville" value={form.ville} onChange={handleChange} /><SelectField label="Pays" name="pays" value={form.pays} onChange={handleChange} options={PAYS} /></div><div className="grid grid-cols-1 gap-5 sm:grid-cols-2"><Field label="Email (optionnel)" name="email" type="email" value={form.email} onChange={handleChange} required={false} /><Field label="Téléphone" name="telephone" type="tel" value={form.telephone} onChange={handleChange} /></div><SelectField label="Statut" name="statut" value={form.statut} onChange={handleChange} options={STATUTS} />
           <label className="card-toggle group flex cursor-pointer items-center justify-between gap-4 rounded-2xl border border-[#cfe2c8] bg-[linear-gradient(120deg,#f7faf5,#edf6e9)] px-5 py-4 text-sm font-bold text-[#286642] shadow-[0_8px_22px_rgba(40,102,66,.06)] transition hover:-translate-y-0.5 hover:border-[#168449]">
@@ -96,7 +125,7 @@ function SuccessMessage({ onReset }) {
   return <div className="py-10 text-center"><div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[#e4f4df] text-3xl">✓</div><p className="mt-5 text-xl font-black text-[#168449]">Inscription réussie</p><p className="mx-auto mt-3 max-w-sm text-sm leading-6 text-[#5c6e62]">Merci de rejoindre le mouvement. La Section Pologne reviendra bientôt vers vous.</p><button onClick={onReset} className="mt-7 text-sm font-bold text-[#168449] underline underline-offset-4">Inscrire une autre personne</button></div>
 }
 
-function Value({ label }) { return <div className="border border-[#dce5d9] bg-[#f7faf5] px-4 py-3 text-center text-sm font-bold text-[#286642]">{label}</div> }
+function Value({ label }) { return <div className="rounded-xl border border-[#dce5d9] bg-[#f7faf5] px-4 py-3 text-center text-sm font-bold text-[#286642] shadow-[0_8px_20px_rgba(21,52,35,.05)]">{label}</div> }
 function Field({ label, name, value, onChange, type = 'text', required = true }) { return <label className="block"><span className="mb-2 block text-xs font-bold uppercase tracking-[.08em] text-[#52665a]">{label} {required && <span className="text-[#ce1126]">*</span>}</span><input type={type} name={name} value={value} onChange={onChange} required={required} className="form-control w-full border border-[#d6dfd6] bg-[#fbfcfa] px-4 py-3.5 text-sm text-[#173723] outline-none transition focus:border-[#168449] focus:bg-white focus:ring-4 focus:ring-[#168449]/10" /></label> }
 function SelectField({ label, name, value, onChange, options }) { return <label className="block"><span className="mb-2 block text-xs font-bold uppercase tracking-[.08em] text-[#52665a]">{label} <span className="text-[#ce1126]">*</span></span><select name={name} value={value} onChange={onChange} required className="form-control w-full border border-[#d6dfd6] bg-[#fbfcfa] px-4 py-3.5 text-sm text-[#173723] outline-none transition focus:border-[#168449] focus:bg-white focus:ring-4 focus:ring-[#168449]/10"><option value="">-- Sélectionner --</option>{options.map((option) => <option key={option} value={option}>{option}</option>)}</select></label> }
 
